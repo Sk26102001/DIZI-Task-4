@@ -31,7 +31,7 @@ export default function ClassSelection() {
           </div>
 
           {/* Image */}
-          <div className="flex-shrink-0 w-40 sm:w-60 md:w-72 lg:w-[25rem] relative">
+          <div className="flex-shrink-0 w-56 sm:w-60 md:w-72 lg:w-[25rem] relative">
             <div className="absolute inset-0 rounded-full bg-purple-400 blur-2xl opacity-40"></div>
             <img
               src="./jee-removebg-preview.png"
